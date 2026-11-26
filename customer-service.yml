@@ -1,0 +1,31 @@
+
+# Puerto del microservicio
+server:
+  port: 8081
+
+spring:
+  # Conexión a MySQL
+  datasource:
+    url: "jdbc:mysql://localhost:3306/tp_fintech?createDatabaseIfNotExist=true"
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    username: root
+    password: root
+
+  # Configuración de JPA e Hibernate
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+  # Configuración de Jackson
+  jackson:
+    serialization:
+      indent-output: true
+
+# Eureka deshabilitado temporalmente
+eureka:
+  client:
+    enabled: false

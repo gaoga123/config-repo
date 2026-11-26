@@ -1,0 +1,6 @@
+# Configuración compartida por los microservicios
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
