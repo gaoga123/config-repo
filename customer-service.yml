@@ -27,6 +27,7 @@ spring:
 # Configuración del registro y descubrimiento de servicios
 eureka:
   client:
-    enabled: false
-    register-with-eureka: false
-    fetch-registry: false
+    enabled: true
+    register-with-eureka: true
+    fetch-registry: true
+
